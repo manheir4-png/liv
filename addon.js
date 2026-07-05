@@ -1,4 +1,4 @@
-const { addonBuilder, serveHTTP } = require('../src/index.js')
+const { addonBuilder, serveHTTP } = require('./src/index.js')
 const fs = require('fs')
 const path = require('path')
 
